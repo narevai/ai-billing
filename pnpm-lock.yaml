@@ -79,8 +79,8 @@ catalogs:
       specifier: 2.11.38
       version: 2.11.38
     dompurify:
-      specifier: 3.4.18
-      version: 3.4.18
+      specifier: 3.5.0
+      version: 3.5.0
     eslint-plugin-jsdoc:
       specifier: 65.4.3
       version: 65.4.3
@@ -373,7 +373,7 @@ importers:
         version: 1.0.5
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       dotenv:
         specifier: ^16.4.5
         version: 16.6.1
@@ -858,7 +858,7 @@ importers:
         version: 1.0.5
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       dotenv:
         specifier: ^16.4.5
         version: 16.6.1
@@ -1172,7 +1172,7 @@ importers:
         version: 1.0.5
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       dotenv:
         specifier: ^16.4.5
         version: 16.6.1
@@ -7740,8 +7740,8 @@ packages:
   dom-accessibility-api@0.6.3:
     resolution: {integrity: sha512-7ZgogeTnjuHbo+ct10G9Ffp0mif17idi0IyWNVA/wcwcm7NPOD/WEHVP3n7n3MhXqxoIYm8d6MuZohYWIZ4T3w==}
 
-  dompurify@3.4.18:
-    resolution: {integrity: sha512-ofe3wI/uNm68HInABYFJYqQxRw1EaKAjNdrFVKqjUY+UZurvNd2L/HuQe097s/4RivWiZyP6tT7aoT8atjfhwg==}
+  dompurify@3.5.0:
+    resolution: {integrity: sha512-LYC0ZkE8P1V42JsRYTwMdme/2ET8SpOc5AA2eOFjP/IadvRd2fwiT4TVz5vkfy0XUx12aS2UaRkTnfVPNOv9vw==}
 
   dotenv@16.6.1:
     resolution: {integrity: sha512-uBq4egWHTcTt33a72vpSG0z3HnPuIl6NqYcTrKEg2azoEyl2hpW0zqlxysq2pK9HlDIHyHyakeYaYnSAwd8bow==}
@@ -8152,6 +8152,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   google-auth-library@10.9.1:
     resolution: {integrity: sha512-i1ydyHrqcIxXkWh/uBmVkzCvIuq5yiK2ATndIe5XxKholrG/MTYP9xGYka4sQhrbIAgGjL2B6NOE7rFaiF3fXw==}
@@ -14147,7 +14148,7 @@ snapshots:
 
   dom-accessibility-api@0.6.3: {}
 
-  dompurify@3.4.18:
+  dompurify@3.5.0:
     optionalDependencies:
       '@types/trusted-types': 2.0.7
 
@@ -15239,7 +15240,7 @@ snapshots:
       d3-sankey: 0.12.3
       dagre-d3-es: 7.0.14
       dayjs: 1.11.23
-      dompurify: 3.4.18
+      dompurify: 3.5.0
       es-toolkit: 1.46.1
       fastdom: 1.0.12
       katex: 0.16.47
